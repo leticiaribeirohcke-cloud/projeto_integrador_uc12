@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESMT - Segurança e Medicina do Trabalho</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="pagina-sesmt">
+
+    <div class="voltar">
+        ← Voltar
+    </div>
+
+    <section class="card-sesmt">
+
+        <header>
+
+            <h1>
+                SESMT - Segurança e Medicina do Trabalho
+            </h1>
+
+            <p class="subtitulo">
+                Preencha o formulário abaixo para registrar a ocorrência
+            </p>
+
+        </header>
+
+        <form>
+
+            <label for="data-acidente">
+                Data e Hora do Acidente *
+            </label>
+
+            <input 
+                type="datetime-local"
+                id="data-acidente"
+                name="data-acidente">
+
+            <label for="local-acidente">
+                Local do Acidente *
+            </label>
+
+            <input 
+                type="text"
+                id="local-acidente"
+                name="local-acidente"
+                placeholder="Ex: Setor de Produção - Linha 3, Sala 205">
+
+            <div class="duas-colunas">
+
+                <div>
+
+                    <label for="gravidade">
+                        Gravidade *
+                    </label>
+
+                    <select 
+                        id="gravidade"
+                        name="gravidade">
+
+                        <option value="">
+                            Selecione...
+                        </option>
+
+                        <option value="leve">
+                            Leve - Sem Necessidade Médica
+                        </option>
+
+                        <option value="moderada">
+                            Moderada
+                        </option>
+
+                        <option value="grave">
+                            Grave
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div>
+
+                    <label for="tipo-lesao">
+                        Tipo de Lesão/Ocorrência *
+                    </label>
+
+                    <select
+                        id="tipo-lesao"
+                        name="tipo-lesao">
+
+                        <option value="">
+                            Selecione...
+                        </option>
+
+                        <option value="queda">
+                            Queda
+                        </option>
+
+                        <option value="corte">
+                            Corte
+                        </option>
+
+                        <option value="queimadura">
+                            Queimadura
+                        </option>
+
+                        <option value="outro">
+                            Outro
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="duas-colunas">
+
+                <div>
+
+                    <label for="vitima">
+                        Nome da Vítima
+                    </label>
+
+                    <input
+                        type="text"
+                        id="vitima"
+                        name="vitima"
+                        placeholder="Nome Completo ou Matrícula">
+
+                </div>
+
+                <div>
+
+                    <label for="testemunha">
+                        Nome da Testemunha
+                    </label>
+
+                    <input
+                        type="text"
+                        id="testemunha"
+                        name="testemunha"
+                        placeholder="Nome de quem presenciou">
+
+                </div>
+
+            </div>
+
+            <div class="aviso-sesmt">
+
+                <h3>
+                    Informações para o SESMT:
+                </h3>
+
+                <ul>
+
+                    <li>
+                        O SESMT investigará as causas do acidente
+                    </li>
+
+
+                    <li>
+                        Fotos do local podem ser úteis para análise
+                    </li>
+
+
+                    <li>
+                        Não altere o local do acidente antes da vistoria
+                    </li>
+
+
+                    <li>
+                        A CAT (Comunicação de Acidente de Trabalho) será emitida se necessário
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <label for="descricao">
+                Descrição Detalhada do Acidente *
+            </label>
+
+            <textarea
+
+                id="descricao"
+                name="descricao"
+                placeholder="Descreva como o acidente ocorreu, quais foram as condições do local, equipamentos envolvidos, etc...">
+
+            </textarea>
+
+            <div class="botoes">
+
+                <button 
+                    type="button"
+                    class="botao-cancelar">
+
+                    Cancelar
+
+                </button>
+
+                <button 
+                    type="submit"
+                    class="botao-enviar">
+
+                    Enviar Relato
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+</body>
+</html>

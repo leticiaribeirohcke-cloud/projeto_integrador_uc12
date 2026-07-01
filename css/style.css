@@ -1,0 +1,370 @@
+/* ===================================
+SISTEMA DE RELATO DE ACIDENTES
+====================================*/
+
+/* ----- RESET ----- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#F7F2EE;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#333;
+}
+
+.pagina-acidentes{
+    width:100%;
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+
+/* ----- CABECALHO ----- */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.icone-alerta {
+    font-size: 30px;
+    color: #333;
+}
+
+.cabecalho h1 {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.cabecalho p{
+    font-size: 13px;
+    color: #555;
+}
+
+
+/* ----- ALERTA DE EMEGÊMCIA ----- */
+
+.alerta-grave {
+    border: 2px solid #D94841;
+    background: #FFF1F0;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.alerta-grave h2{
+    color: #B83A34;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.alerta-grave p{
+    font-size: 11px;
+}
+
+
+/* ----- CARDS ----- */
+
+.cards-emergencia {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    min-height: 110px;
+    border-radius: 12px;
+    padding: 14px;
+    position: relative;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transition: .2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-destaque {
+    grid-column: span 1;
+}
+
+.tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #C85B4E;
+    color: white;
+    font-size: 9px;
+    padding: 4px 8px;
+    border-radius: 0 10px 0 10px;
+}
+
+.icone {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.card h3 {
+    font-size: 13px;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 10px;
+    color: #555;
+}
+
+
+/* ----- CORES DOS ÍCONES ----- */
+
+.vermelho {
+    background: #FFE1DE;
+}
+
+.amarelo {
+    background: #FFF0A8;
+}
+
+.azul {
+    background: #C9D7FF;
+}
+
+.verde {
+    background: #CFFFA5;
+}
+
+.roxo {
+    background: #E5D2FF;
+}
+
+.azul-claro {
+    background: #CDEFFF;
+}
+
+.cinza {
+    background: #E5E5E5;
+}
+
+
+/* ----- INFORMAÇÕES ----- */
+
+.informacoes {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba (0, 0, 0, 0.15);
+}
+
+.informacoes h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.informacoes ul {
+    padding-left: 20px;
+}
+
+.informacoes li {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+
+/* ----- RESPONSIVO ----- */
+
+@media(max-width: 700px) {
+    .cards-emergencia {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalho h1 {
+        font-size: 20px;
+    }
+}
+
+
+/* ===================================
+PÁGINA SESMT - FORMULÁRIO DE RELATO
+====================================*/
+
+.pagina-sesmt {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+
+/* ----- BOTÃO VOLTAR ----- */
+
+.pagina-sesmt .voltar {
+    width: 400px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+
+/* ----- CARD DO FORMULÁRIO ----- */
+
+.card-sesmt {
+    width: 400px;
+    background: white;
+    border-radius: 15px;
+    padding: 18px 25px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15)
+}
+
+.card-sesmt h1 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.subtitulo {
+    font-size: 11px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+/* ----- CAMPOS ----- */
+
+.card-sesmt form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-sesmt label {
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.card-sesmt input,
+.card-sesmt select,
+.card-sesmt textarea {
+    width: 100%;
+    border: 1px solid #CFCFCF;
+    border-radius: 9px;
+    padding: 9px;
+    font-size: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+    outline: none;
+    background: white;
+}
+
+.card-sesmt input:focus,
+.card-sesmt select:focus,
+.card-sesmt textarea:focus {
+    border-color: #D9A900;
+}
+
+.card-sesmt select {
+    height: 36px;
+}
+
+.card-sesmt textarea {
+    height: 75px;
+    resize: none;
+}
+
+
+/* ----- CAMPOS LADO A LADO ----- */
+
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+
+/* ----- AVISO SESMT ----- */
+
+.aviso-sesmt {
+    margin-top: 10px;
+    background: #FFFBE8;
+    border: 2px solid #E3C000;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.aviso-sesmt h3 {
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.aviso-sesmt ul {
+    padding-left: 15px;
+}
+
+.aviso-sesmt li {
+    font-size: 10px;
+    margin-bottom: 3px;
+}
+
+
+/* ----- BOTÕES ----- */
+
+.botoes {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.botoes button {
+    width: 50%;
+    height: 32px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-cancelar {
+    background: white;
+    border: 1px solid #BBB;
+    color: #555;
+}
+
+.botao-enviar {
+    background: #D9A900;
+    border: 1px solid #D9A900;
+    color: white;
+}
+
+.botao-enviar:hover {
+    background: #C39200;
+}
+
+/* ----- RESPONSIVO ----- */
+
+@media(max-width:500px) {
+    .card-sesmt,
+    .pagina-sesmt .voltar {
+        width: 100%;
+    }
+
+    .duas-colunas {
+        grid-template-columns: 1fr;
+    }
+}
