@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UC12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="titulo">
+    <img src="imagem/placadeperigo.png" alt="">
+    <h1>Produtos Químicos</h1>
+</div>
+
+
+<p class="mensagem">
+        Preencha o formulário abaixo para registrar a ocorrência.
+    </p>
+
+
+<br> <br>
+
+
+<div class="alerta">
+    <img src="imagem/placadeperigo.png" alt="">
+    <p>Esta é uma <b>EMERGÊNCIA</b>. As equipes serão acionadas imediatamente após o envio.</p>
+</div>
+
+<br><br>
+
+
+<form class="alternativas">
+    <p>Data e hora do acidente *</p>
+    <input type="datetime-local" id="dataHora">
+<br>
+    <p> Local do acidente *</p>
+    <input type="text" id="local" placeholder="Digite o local do acidente">
+    <br>
+    <br>
+    <br>
+    <!-- iSSO E PARA QUE O USÁRIO CONSIGA ESCOLHER A GRAVIDADE DA SITUAÇÃO DO ACIDENTE  -->
+     
+    <div class="linha-select">
+<select id="gravidade" name="gravidade">
+    <option value="">Selecione a gravidade do acidente</option>
+    <option value=""> Baixa-sem necessidade de atendimento médico.</option>
+    <option value="media">Média-atendimento médico necessário.</option>
+    <option value="alta">Alta-afastamento do trabalho.</option>
+    <option value="critica">Crítica-risco de vida.</option>
+</select>
+
+
+<select id="lesao" name="lesao">
+    <option value="">Tipo de lesão/Ocorrência</option>
+     <option>Incêndio</option>
+    <option>Princípio de Incêndio</option>
+    <option>Queimadura de 1º Grau</option>
+    <option>Queimadura de 2º Grau</option>
+    <option>Queimadura de 3º Grau</option>
+    <option>Inalação de Fumaça</option>
+    <option>Corte</option>
+    <option>Laceração</option>
+    <option>Escoriação</option>
+    <option>Perfuração</option>
+    <option>Fratura</option>
+    <option>Luxação</option>
+    <option>Entorse</option>
+    <option>Queda</option>
+    <option>Choque Elétrico</option>
+    <option>Explosão</option>
+    <option>Vazamento de Gás</option>
+    <option>Exposição a Produto Químico</option>
+    <option>Intoxicação</option>
+    <option>Desmaio</option>
+    <option>Mal Súbito</option>
+    <option>Atropelamento</option>
+    <option>Colisão</option>
+    <option>Aprisionamento</option>
+    <option>Outro</option>
+</select>
+</div>
+
+
+<br> <br>
+
+<div class="nomes">
+<input type="text" id="nome" placeholder="Nome da vítima">
+<input type="text" id="nome" placeholder="Nome da testemunha">
+</div>
+
+
+</form>
+
+
+
+
+<div class="Caixa">
+
+
+    <h2>Procedimentos para Produtos Químicos:</h2>
+
+
+    <ul>
+        <li>Identifique o produto químico envolvido (Consulte a FISPQ).</li>
+        <li>Isole a área e impeça a aproximação de pessoas.</li>
+        <li>Em caso de contato com pele ou olhos, lave abundantemente com água.</li>
+        <li>Ventile o ambiente se houver vapores tóxicos.</li>
+        <li>Não tente neutralizar o produto sem a orientação técnica.</li>
+    </ul>
+</div>
+
+
+
+<br> <br>
+
+
+<p class="descricao">Descrição detalhada do acidente *</p>
+<br>
+    <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+   <div class="botoes">
+    <button type="reset" value="Cancelar" id="btncancelar">Cancelar</button>
+    <button type="submit" value="Acionar emergência" id="btnacionar">Acionar emergência</button> </div>
+
+
+ 

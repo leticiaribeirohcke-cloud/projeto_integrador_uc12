@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergência médica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    
+<body
+style="background-color: white;">
+</body>
+
+
+<div class="caminhao">
+<img src="imagem/caminhao.png">
+
+<h2> Sua Informação 
+ Pode Salvar vidas</h2>
+
+<p>Ao preencher este formulário,você <br>
+ajudou os bomboreiros <br>agir mais rápido
+e com precisão</p>
+<br>
+<br>
+ 
+<div class="emergencia">
+        <h3>Em caso de emergência</h3>
+
+        <div class="telefone">
+            <img src="imagem/phonered.png" alt="Telefone">
+            <div>
+                <strong>Ligue 193</strong>
+                <span>Corpo de Bombeiros</span>
+            </div>
+
+            <br> 
+            <br>
+
+        </div>
+
+        <br>
+        <br>
+
+        <div class="seguranca">
+            <img src="imagem/segurança.png" alt="Escudo">
+            <p>Se for seguro, siga os procedimentos ao lado.</p>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+
+
+
+<!-- ISSO E PARA QUE O USÁRIO CONSIGA VOLTAR PARA A PÁGINA INICIAL -->
+<a href="pagina_inicial.html" class="voltar" >
+    <img src="imagem/voltar.png">
+</a>
+
+<!-- TITULO -->
+<div class="titulo">
+    <h1>Emergência Médica</h1>
+</div>
+
+
+<p class="mensagem">
+        Preencha o formulário abaixo para registrar a ocorrência.
+    </p>
+
+<br> <br>
+
+
+<div class="alerta">
+    <img src="imagem/placadeperigo.png" alt="">
+    <p>Esta é uma situação de emergência. Após o envio deste formulário, a equipe responsável será acionada imediatamente para prestar o atendimento necessário.</p>
+</div>
+
+<br><br>
+
+
+<form class="alternativas">
+    <p>Data e hora do acidente *</p>
+    <input type="datetime-local" id="dataHora">
+<br>
+    <p> Local do acidente *</p>
+    <input type="text" id="local" placeholder="Digite o local do acidente">
+    <br>
+    <br>
+    <br>
+    <!-- iSSO E PARA QUE O USRIO CONSIGA ESCOLHER A GRAVIDADE DA SITUAÇÃO DO ACIDENTE  -->
+
+    <div class="linha-select">
+<select id="gravidade" name="gravidade">
+    <option value="">Selecione a gravidade do acidente</option>
+    <option value=""> Baixa-sem necessidade de atendimento médico.</option>
+    <option value="media">Média-atendimento médico necessário.</option>
+    <option value="alta">Alta-afastamento do trabalho.</option>
+    <option value="critica">Crítica-risco de vida.</option>
+</select>
+
+
+<select id="lesao" name="lesao">
+    <option value="">Tipo de lesão/Ocorrência</option>
+     <option>Incêndio</option>
+    <option>Princípio de Incêndio</option>
+    <option>Queimadura de 1º Grau</option>
+    <option>Queimadura de 2º Grau</option>
+    <option>Queimadura de 3º Grau</option>
+    <option>Inalação de Fumaça</option>
+    <option>Corte</option>
+    <option>Laceração</option>
+    <option>Escoriação</option>
+    <option>Perfuração</option>
+    <option>Fratura</option>
+    <option>Luxação</option>
+    <option>Entorse</option>
+    <option>Queda</option>
+    <option>Choque Elétrico</option>
+    <option>Explosão</option>
+    <option>Vazamento de Gás</option>
+    <option>Exposição a Produto Químico</option>
+    <option>Intoxicação</option>
+    <option>Desmaio</option>
+    <option>Mal Súbito</option>
+    <option>Atropelamento</option>
+    <option>Colisão</option>
+    <option>Aprisionamento</option>
+    <option>Outro</option>
+</select>
+</div>
+
+
+<br> <br>
+
+<div class="nomes">
+<input type="text" id="nome" placeholder="Nome da vítima">
+<input type="text" id="nome" placeholder="Nome da testemunha">
+</div>
+
+
+
+<div class="situacao-vitima">
+
+    <div class="campo">
+        <label>Estado da vítima</label>
+        <select>
+            <option>Selecione</option>
+            <option>Consciente</option>
+            <option>Inconsciente</option>
+            <option>Desorientada</option>
+            <option>Respirando normalmente</option>
+            <option>Não respira</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label>Lesão principal</label>
+        <select>
+            <option>Selecione</option>
+            <option>Queimadura</option>
+            <option>Fratura</option>
+            <option>Sangramento intenso</option>
+            <option>Choque elétrico</option>
+            <option>Corte profundo</option>
+        </select>
+    </div>
+
+</div>
+
+</form>
+<br>
+<br>
+
+<!-- Isso e para op usuario consiga colocar alguma foto do ocorrido -->
+
+<div class="upload-foto">
+
+    <label for="foto">Anexar foto da ocorrência</label>
+
+    <input type="file" id="foto" accept="image/*">
+
+   
+
+    <img id="preview" src="" alt="">
+</div>
+
+
+<div class="Caixa">
+
+
+    <h2>Orientações de Emergência</h2>
+
+
+    <ul>
+        <li>Acione o SAMU (192) imediatamente antes de preencher este formulário, caso a situação exija atendimento médico urgente.</li>
+        <li>Não mova a vítima se houver suspeita de lesão na coluna, pescoço ou cabeça, exceto em caso de risco iminente.</li>
+        <li>Em caso de sangramento, aplique pressão direta sobre o ferimento utilizando um pano ou gaze limpos, se possível.</li>
+        <li>Mantenha curiosos afastados e deixe o local livre para facilitar o atendimento da equipe de emergência.</li>
+    </ul>
+</div>
+
+
+
+<br> <br>
+
+
+<p class="descricao">Descrição detalhada do acidente *</p>
+<br>
+    <textarea id="mensagem" name="mensagem" placeholder="Descreva como o acidente ocorreu, quais foram as condições do local,equipamentos envolvidos, etc..." required></textarea>
+
+   <div class="botoes">
+
+    <button type="reset" value="Cancelar" id="btncancelar1">Cancelar</button>
+    <button type="submit" value="Acionar emergência" id="btnacionar2">Acionar emergência</button> </div>
+
+
+
+
+<footer class="rodape">
+    <p><strong>Brigada de Incêndio</strong> | Sistema de Registro de Ocorrências</p>
+    <p>Em caso de emergência, acione imediatamente o Corpo de Bombeiros (193) ou o SAMU (192).</p>
+    <p>© 2026 - Todos os direitos reservados.</p>
+</footer>
